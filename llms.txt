@@ -1,0 +1,28 @@
+# Tulia Hospital
+
+> Tulia Hospital is a licensed private hospital in Isiolo Township, Isiolo County, Kenya, located off the A2 Isiolo–Moyale Highway (P.O. Box 318-60300, Isiolo). Open 24 hours for accident and emergency care.
+
+- Phone (24-hour emergency line): +254 20 878 7977 (020 878 7977)
+- Email: info@tuliahospital.co.ke
+- Website: https://tuliahospital.co.ke
+- Facebook: https://www.facebook.com/profile.php?id=61597525721813
+- Map (OpenStreetMap): https://www.openstreetmap.org/node/14503931959
+- Coordinates: 0.3474236, 37.5819982
+
+## Services
+- 24-hour Accident & Emergency (casualty)
+- Outpatient (OPD) consultation for adults and children
+- Maternity: antenatal clinics, delivery, postnatal care
+- Maternal and Child Health (MCH): immunisation, growth monitoring, nutrition
+- Laboratory (most routine results same day)
+- Pharmacy
+
+## Payment
+SHA (Social Health Authority), Kenyan corporate and private medical insurance, M-Pesa, bank transfer and cash. International (overseas) insurance is not accepted.
+
+## Pages
+- [Home](https://tuliahospital.co.ke/)
+- [About Us](https://tuliahospital.co.ke/about.html)
+- [Services](https://tuliahospital.co.ke/services.html)
+- [Patients & Visitors](https://tuliahospital.co.ke/patients.html)
+- [Contact Us](https://tuliahospital.co.ke/contact.html)

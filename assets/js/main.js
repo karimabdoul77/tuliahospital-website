@@ -38,7 +38,7 @@ var yr = document.getElementById('year');
 if (yr) yr.textContent = new Date().getFullYear();
 var map = document.getElementById('map');
 if (map && /tuliahospital\.co\.ke$/.test(location.hostname)) {
-map.innerHTML = '<iframe title="Tulia Hospital location" loading="lazy" src="https://maps.google.com/maps?q=Isiolo%2C%20Kenya&z=14&output=embed"></iframe>';
+map.innerHTML = '<iframe title="Tulia Hospital location" loading="lazy" src="https://maps.google.com/maps?q=0.3474236,37.5819982&z=16&output=embed"></iframe>';
 }
 var form = document.getElementById('contactForm');
 if (form) {
